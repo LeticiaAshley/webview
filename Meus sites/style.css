@@ -1,0 +1,25 @@
+/* Estiliza o fundo da página inteira*/
+
+bory{
+    backgroud-color: #e9d7e9; /*Cor cinza claro no fundo*/
+    font-family: sans-serif; /*Fonte sem serifa, mais moderna*/
+    display: flex;/*Ativa o modo de alinhamento flexível*/
+    justify-content: center;/*Centraliza na horizontal*/
+    align-items: center;/*Centraliza na vertical*/
+    height: 100vh;/*Garante que o corpo ocupe a altura toda da tela*/
+    margin: 0;/*Tira espaços indesejados nas bordas*/
+
+}
+/*Estiliza a nossa 'caixa-principal' definida no html*/
+.caixa-principal{
+    background-color: white;/*Fundo branco para a caixa*/
+    padding: 30px;/*Espaço interno*/
+    border-radius: 12px;/*Arredonda as pontas da caixa*/
+    box-shadow: 0 4px 10px rgb(0,0,0,0.1);/*Sombra suave para dar profundidade*/
+    text-align: center;/*Centraliza o texto dentro da caixa*/
+}
+/*Estiliza o botão*/
+
+button{
+    background-color: #996fcf;/*Escurece o azul no hover*/
+}
